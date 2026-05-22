@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منهج صناعة مصمم جرافيك محترف</title>
+    <!-- Google Fonts: Cairo for Arabic & Inter for English -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;850&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Glow Elements -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>
+                CREATIVE.GD
+                <span class="logo-accent">/&gt;</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#hero">الرئيسية</a>
+                <a href="#roadmap">خارطة المنهج</a>
+                <a href="#stage1">التأسيس</a>
+                <a href="#stage2">الفوتوشوب</a>
+                <a href="#stage3">التطبيق العملي</a>
+                <a href="#stage4">سوق العمل</a>
+            </nav>
+            <div class="header-cta">
+                <a href="#roadmap" class="btn btn-sm btn-outline">استكشف المنهج</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">من الصفر إلى الاحتراف الكامل 🚀</span>
+                <h1 class="hero-title">منهج صناعة <br><span class="gradient-text">مصمم جرافيك محترف</span></h1>
+                <p class="hero-subtitle">
+                    رحلة تفاعلية متكاملة لتشكيل عقلية المصمم المفكر، ترويض أدوات أدوبي فوتوشوب، واقتحام سوق العمل الحر والشركات بثقة وقوة.
+                </p>
+                <div class="hero-actions">
+                    <a href="#roadmap" class="btn btn-primary">ابدأ رحلتك الآن</a>
+                    <a href="#stage1" class="btn btn-secondary">شاهد المحاكيات التفاعلية</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <!-- Creative Interactive Canvas Box -->
+                <div class="canvas-box">
+                    <div class="canvas-grid"></div>
+                    <!-- Floating Design Elements (SVGs) -->
+                    <div class="floating-el el-circle" id="hero-circle">
+                        <svg width="60" height="60" viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="40" stroke="url(#gradient-purple)" stroke-width="4" fill="none" stroke-dasharray="10 5" />
+                            <defs>
+                                <linearGradient id="gradient-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#a855f7" />
+                                    <stop offset="100%" stop-color="#ec4899" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="floating-el el-triangle" id="hero-triangle">
+                        <svg width="50" height="50" viewBox="0 0 100 100">
+                            <polygon points="50,15 90,85 10,85" stroke="url(#gradient-cyan)" stroke-width="4" fill="none" />
+                            <defs>
+                                <linearGradient id="gradient-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#06b6d4" />
+                                    <stop offset="100%" stop-color="#3b82f6" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="floating-el el-pen" id="hero-pen">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 20h9"/>
+                            <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+                        </svg>
+                    </div>
+                    <div class="floating-el el-cursor" id="hero-cursor">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                            <polygon points="3,3 10.07,19.97 12.58,12.58 19.97,10.07" />
+                        </svg>
+                    </div>
+                    <!-- Central Art piece -->
+                    <div class="art-card">
+                        <div class="art-badge">تصميم جرافيكي</div>
+                        <div class="art-title">عقلية المصمم</div>
+                        <div class="art-desc">الفن يطرح أسئلة، والتصميم يجيب عليها.</div>
+                        <div class="art-footer">
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section (Timeline) -->
+    <section id="roadmap" class="roadmap-section">
+        <div class="section-header">
+            <h2 class="section-title">خريطة طريق المصمم المحترف</h2>
+            <p class="section-desc">أربعة مراحل مدروسة بعناية لتنتقل بك من خطوة البداية إلى الاحتراف الفعلي والربح المادي</p>
+        </div>
+
+        <div class="roadmap-container">
+            <div class="roadmap-line"></div>
+            
+            <!-- Stage 1 Card -->
+            <div class="roadmap-card-wrapper scroll-anim right">
+                <div class="roadmap-number">01</div>
+                <div class="roadmap-card card-glow-purple">
+                    <div class="card-icon">🧠</div>
+                    <h3 class="card-title">المرحلة الأولى: التأسيس وبناء العقلية</h3>
+                    <p class="card-info">تدريب العين، وفهم لغة البصر وسيكولوجية الألوان والمحاذاة والخطوط لتفكر كمحلل للمشاكل بصرياً.</p>
+                    <a href="#stage1" class="card-link">استكشف المرحلة والمحاكي &larr;</a>
+                </div>
+            </div>
+
+            <!-- Stage 2 Card -->
+            <div class="roadmap-card-wrapper scroll-anim left">
+                <div class="roadmap-number">02</div>
+                <div class="roadmap-card card-glow-cyan">
+                    <div class="card-icon">🖥️</div>
+                    <h3 class="card-title">المرحلة الثانية: ترويض فوتوشوب</h3>
+                    <p class="card-info">إتقان أدوات القص والدمج الرقمي، الألوان، الإضاءة، نظام الطبقات والأقنعة دون عوائق تقنية.</p>
+                    <a href="#stage2" class="card-link">استكشف المرحلة والمحاكي &larr;</a>
+                </div>
+            </div>
+
+            <!-- Stage 3 Card -->
+            <div class="roadmap-card-wrapper scroll-anim right">
+                <div class="roadmap-number">03</div>
+                <div class="roadmap-card card-glow-orange">
+                    <div class="card-icon">💼</div>
+                    <h3 class="card-title">المرحلة الثالثة: المجالات التطبيقية</h3>
+                    <p class="card-info">تحويل المهارة لمشاريع حقيقية: تصاميم السوشيال ميديا الجاذبة للانتباه، والمطبوعات التجارية وتجهيزها للمطابع.</p>
+                    <a href="#stage3" class="card-link">استكشف المرحلة والأعمال &larr;</a>
+                </div>
+            </div>
+
+            <!-- Stage 4 Card -->
+            <div class="roadmap-card-wrapper scroll-anim left">
+                <div class="roadmap-number">04</div>
+                <div class="roadmap-card card-glow-green">
+                    <div class="card-icon">🚀</div>
+                    <h3 class="card-title">المرحلة الرابعة: الانطلاق لسوق العمل</h3>
+                    <p class="card-info">بناء معرض أعمال احترافي (Portfolio)، فهم سيكولوجية العميل، التعامل مع طلبات التعديل، وحساب التسعير المادي العادل.</p>
+                    <a href="#stage4" class="card-link">استكشف المرحلة والآلة الحسابية &larr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STAGE 1: THE FOUNDATION -->
+    <section id="stage1" class="stage-detail-section purple-theme">
+        <div class="detail-container">
+            <div class="detail-info">
+                <span class="stage-tag">المرحلة الأولى</span>
+                <h2 class="detail-title">تشكيل عقلية المصمم والأسس النظرية</h2>
+                <p class="detail-lead">
+                    الهدف الأساسي هنا هو تدريب العين وفهم لغة البصر. لكي تصبح مصمماً، يجب أولاً أن تفكر كمحلل للمشكلات وليس مجرد منفّذ للأدوات.
+                </p>
+                
+                <div class="lessons-grid">
+                    <div class="lesson-item">
+                        <h4>1. مقدمة في التصميم الجرافيكي</h4>
+                        <p><strong>ما هو الجرافيك ديزاين؟</strong> هو علم حل المشكلات بصرياً، وليس مجرد فن تشكيلي. 
+                        <br><strong>الفرق الجوهري:</strong> الفن يسأل أسئلة ويثير التأمل، أما التصميم الجرافيكي فيجيب عن تلك الأسئلة ويقدم حلولاً واضحة للشركات والجمهور.</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4>2. عناصر التصميم (Design Elements)</h4>
+                        <p>اللبنات الأساسية لبناء أي تصميم: <strong>النقطة، الخط، الشكل (Shape)، الملمس (Texture)</strong>، بالإضافة إلى <strong>المساحات البيضاء أو السلبية (Negative Space)</strong> التي تمنح التصميم نفساً وتريح العين.</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4>3. مبادئ التصميم (Design Principles)</h4>
+                        <p>القوانين التي تحكم ترتيب عناصر التصميم: 
+                        <br>• <strong>التوازن (Balance) والتناظر:</strong> توزيع الثقل البصري في المساحة.
+                        <br>• <strong>التباين (Contrast):</strong> استخدام الاختلاف في الحجم أو اللون لإبراز العناصر الهامة.
+                        <br>• <strong>المحاذاة (Alignment) والـ Grid System:</strong> لترتيب العناصر بشكل رياضي منظم ومريح.
+                        <br>• <strong>التسلسل الهرمي البصري (Visual Hierarchy):</strong> طريقة ذكية لتوجيه عين العميل لتقرأ العنصر الأهم أولاً ثم الأقل أهمية بالترتيب.</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4>4. سيكولوجية ونظرية الألوان (Color Theory)</h4>
+                        <p>• <strong>عجلة الألوان والتناغم اللوني:</strong> فهم العلاقات اللونية مثل الألوان الأحادية (Monochromatic)، المتجاورة (Analogous)، والمتقابلة (Complementary).
+                        <br>• <strong>معاني الألوان وتأثيرها النفسي:</strong> فهم سبب اختيار المطاعم للأحمر والأصفر (إثارة وشهية)، واختيار الشركات الطبية والتقنية للأزرق (ثقة وأمان).
+                        <br>• <strong>أنظمة الألوان:</strong> الفرق الجوهري والتقني بين نظام <strong>RGB</strong> (المخصص للشاشات والإضاءة) ونظام <strong>CMYK</strong> (المخصص للمطابع والحبر).</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4>5. علم الخطوط (Typography)</h4>
+                        <p>• <strong>أنواع الخطوط:</strong> متى نستخدم خطوط الـ Serif (ذات الزوائد الكلاسيكية للوقار)، والـ Sans-Serif (المسترسلة الحديثة للشاشات)، والـ Display والـ Script (للعناوين والشعارات).
+                        <br>• <strong>قواعد دمج الخطوط (Font Pairing):</strong> لتجنب التشتت البصري.
+                        <br>• <strong>المسافات:</strong> التحكم في المسافة بين الأسطر (Leading)، المسافة بين حرفين (Kerning)، والمسافات العامة بين الكلمات (Tracking).</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4>6. التغذية البصرية (Visual Feeding)</h4>
+                        <p>• <strong>كيف تبحث عن إلهام؟</strong> استكشاف والبحث في مواقع عالمية مثل Behance, Pinterest, و Dribbble.
+                        <br>• <strong>تحليل التصاميم الناجحة:</strong> تفكيك أعمال كبار المصممين لمعرفة "ليه التصميم ده ناجح ومقنع ومريح للعين؟".</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stage 1 Interactive Simulator -->
+            <div class="detail-simulator">
+                <div class="sim-card">
+                    <div class="sim-header">
+                        <span class="sim-dot red"></span>
+                        <span class="sim-dot yellow"></span>
+                        <span class="sim-dot green"></span>
+                        <span class="sim-title">المحاكي التفاعلي: عجلة الألوان ونظرية الخطوط</span>
+                    </div>
+                    <div class="sim-body">
+                        
+                        <!-- Toggle Tab buttons -->
+                        <div class="sim-tabs">
+                            <button class="tab-btn active" onclick="switchStage1Tab('colors')">سيكولوجية الألوان & RGB/CMYK</button>
+                            <button class="tab-btn" onclick="switchStage1Tab('typography')">علم وتنسيق الخطوط</button>
+                        </div>
+
+                        <!-- Tab Content: Colors -->
+                        <div id="tab-colors" class="tab-content active">
+                            <p class="sim-desc">اختر هارموني لوني معين وتأثيره النفسي لتغيير تصميم اللوحة المجاورة:</p>
+                            
+                            <div class="color-wheel-controls">
+                                <div class="color-presets">
+                                    <div class="preset-btn active" data-preset="corporate" onclick="applyColorPreset('corporate')">
+                                        <strong>أزرق شركات (RGB) 🏢</strong>
+                                        <span>ثقة، أمان، استقرار (شركات تقنية وطبية)</span>
+                                    </div>
+                                    <div class="preset-btn" data-preset="food" onclick="applyColorPreset('food')">
+                                        <strong>أحمر وأصفر طعام (RGB) 🍔</strong>
+                                        <span>إثارة، جوع، لفت انتباه سريع (مطاعم)</span>
+                                    </div>
+                                    <div class="preset-btn" data-preset="luxury" onclick="applyColorPreset('luxury')">
+                                        <strong>ذهبي وأسود فخامة (CMYK) ✨</strong>
+                                        <span>رقي، أناقة، حصرية (مجوهرات وعقارات)</span>
+                                    </div>
+                                </div>
+
+                                <div class="design-preview" id="color-preview-box">
+                                    <div class="preview-badge" id="preview-tag">تصميم تجريبي</div>
+                                    <h4 class="preview-heading" id="preview-heading">بناء الثقة والأمان</h4>
+                                    <p class="preview-desc" id="preview-desc">تستخدم المستشفيات والشركات الكبرى درجات اللون الأزرق لبناء ثقة راسخة مع العملاء.</p>
+                                    <button class="preview-btn" id="preview-action-btn">استشرنا الآن</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab Content: Typography -->
+                        <div id="tab-typography" class="tab-content">
+                            <p class="sim-desc">تحكم في المسافات ونوع الخط لتشاهد كيف تؤثر التغييرات البسيطة على مقروئية وجمال التصميم:</p>
+                            
+                            <div class="typo-controls">
+                                <div class="control-group">
+                                    <label>نوع الخط (Font Family):</label>
+                                    <div class="font-selector">
+                                        <button class="font-btn active" onclick="changePreviewFont('cairo')">خط Cairo (Sans-Serif حديث)</button>
+                                        <button class="font-btn" onclick="changePreviewFont('serif')">خط Serif (كلاسيكي تقليدي)</button>
+                                    </div>
+                                </div>
+
+                                <div class="control-group">
+                                    <label>المساحات بين السطور (Leading): <span id="leading-val">1.6</span></label>
+                                    <input type="range" min="1" max="2.5" step="0.1" value="1.6" class="slider" id="leading-slider" oninput="updateTypography()">
+                                </div>
+
+                                <div class="control-group">
+                                    <label>المسافات بين الحروف (Tracking): <span id="tracking-val">0px</span></label>
+                                    <input type="range" min="-2" max="6" step="0.5" value="0" class="slider" id="tracking-slider" oninput="updateTypography()">
+                                </div>
+
+                                <div class="design-preview typo-preview-box" id="typo-preview-box">
+                                    <h4 id="typo-prev-title">المحاذاة والخطوط تعكس هويتك</h4>
+                                    <p id="typo-prev-body">كيفية توزيع الفراغات بين الحروف والكلمات تحدد ما إذا كان القارئ سيشعر بالراحة والاهتمام أو سيغادر التصميم فوراً.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STAGE 2: ADOBE PHOTOSHOP -->
+    <section id="stage2" class="stage-detail-section cyan-theme">
+        <div class="detail-container">
+            <!-- Stage 2 Interactive Simulator -->
+            <div class="detail-simulator">
+                <div class="sim-card">
+                    <div class="sim-header">
+                        <span class="sim-dot red"></span>
+                        <span class="sim-dot yellow"></span>
+                        <span class="sim-dot green"></span>
+                        <span class="sim-title">لوحة المحاكاة: نظام الطبقات والدمج الرقمي</span>
+                    </div>
+                    <div class="sim-body">
+                        <p class="sim-desc">الـ Non-Destructive Editing (التعديل غير المدمر) يتمحور حول الطبقات. قم بإخفاء وإظهار الطبقات لترى كيف يتم بناء دمج خيالي متكامل:</p>
+                        
+                        <div class="ps-simulator-layout">
+                            <!-- Layers Panel Simulator -->
+                            <div class="ps-layers-panel">
+                                <div class="panel-header">الطبقات (Layers)</div>
+                                <div class="layers-list">
+                                    <div class="layer-item-row" onclick="togglePsLayer('lighting')">
+                                        <input type="checkbox" id="lay-check-lighting" checked>
+                                        <span class="layer-eye">👁️</span>
+                                        <span class="layer-name">الإضاءة السينمائية (Effects)</span>
+                                    </div>
+                                    <div class="layer-item-row" onclick="togglePsLayer('subject')">
+                                        <input type="checkbox" id="lay-check-subject" checked>
+                                        <span class="layer-eye">👁️</span>
+                                        <span class="layer-name">رائد الفضاء (Subject)</span>
+                                    </div>
+                                    <div class="layer-item-row" onclick="togglePsLayer('shadow')">
+                                        <input type="checkbox" id="lay-check-shadow" checked>
+                                        <span class="layer-eye">👁️</span>
+                                        <span class="layer-name">الظل والمنظور (Shadows)</span>
+                                    </div>
+                                    <div class="layer-item-row" onclick="togglePsLayer('background')">
+                                        <input type="checkbox" id="lay-check-background" checked>
+                                        <span class="layer-eye">👁️</span>
+                                        <span class="layer-name">خلفية الكوكب (Background)</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Canvas Preview Simulator -->
+                            <div class="ps-canvas">
+                                <!-- Background Layer -->
+                                <div class="ps-canvas-layer layer-bg" id="ps-layer-background">
+                                    <div class="space-stars"></div>
+                                    <div class="giant-moon"></div>
+                                </div>
+                                <!-- Shadow Layer -->
+                                <div class="ps-canvas-layer layer-shadow" id="ps-layer-shadow">
+                                    <div class="moon-shadow"></div>
+                                </div>
+                                <!-- Subject Layer -->
+                                <div class="ps-canvas-layer layer-subject" id="ps-layer-subject">
+                                    <div class="astronaut">
+                                        <svg viewBox="0 0 100 100" width="90" height="90">
+                                            <!-- Simple Astronaut Shape -->
+                                            <circle cx="50" cy="40" r="22" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2" />
+                                            <rect x="42" y="32" width="16" height="12" rx="4" fill="#1e293b" />
+                                            <rect x="30" y="60" width="40" height="35" rx="10" fill="#e5e7eb" />
+                                            <rect x="36" y="65" width="28" height="15" fill="#a855f7" opacity="0.8" rx="2" />
+                                            <!-- Suit Details -->
+                                            <circle cx="43" cy="72" r="3" fill="#ffffff"/>
+                                            <circle cx="57" cy="72" r="3" fill="#00ffff"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <!-- Lighting/FX Layer -->
+                                <div class="ps-canvas-layer layer-lighting" id="ps-layer-lighting">
+                                    <div class="cyan-neon-glow"></div>
+                                    <div class="magenta-ambient-glow"></div>
+                                    <div class="lens-flare"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="detail-info">
+                <span class="stage-tag">المرحلة الثانية</span>
+                <h2 class="detail-title">ترويض الوحش: إتقان Adobe Photoshop</h2>
+                <p class="detail-lead">
+                    الهدف ليس حفظ الأدوات، بل جعل أصابعك تترجم أفكار عقلك فوراً ودون عوائق على لوحة العمل (Canvas).
+                </p>
+                
+                <div class="lessons-grid">
+                    <div class="lesson-item">
+                        <h4>1. التعرف على واجهة البرنامج والأساسيات</h4>
+                        <p>• فتح مساحات عمل جديدة بالـ <strong>Resolutions الصحيحة</strong>: استخدام دقة <strong>72 DPI</strong> للميديا والشاشات، ودقة <strong>300 DPI</strong> للتصاميم المعدة للطباعة.
+                        <br>• فهم نظام <strong>الطبقات (Layers)</strong>، المجموعات (Groups)، وترتيبها لضمان تنظيم مساحة العمل.</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4>2. أدوات التحديد والقص (Selection & Cutting)</h4>
+                        <p>• أدوات التحديد الأساسية: <strong>Marquee, Lasso, Magic Wand</strong>.
+                        <br>• الاحتراف في استخدام <strong>Pen Tool</strong> (الأداة الأهم والأدق للقص الاحترافي اليدوي).
+                        <br>• استخدام الذكاء الاصطناعي: <strong>Select Subject</strong> و <strong>Select and Mask</strong> لقص العناصر المعقدة كالشعر الطائر وتفريغ الخلفيات الصعبة.</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4>3. الأقنعة والطبقات الذكية (Masking & Smart Objects)</h4>
+                        <p>• <strong>الـ Layer Mask:</strong> جوهر التعديل غير المدمر (Non-Destructive Editing) لإخفاء الأجزاء واستعادتها دون مسح البكسلات الفعلي.
+                        <br>• <strong>الـ Clipping Mask:</strong> حشر صورة أو تأثير بداخل مسار شكل أو نص معين وتطبيقاته الإبداعية.
+                        <br>• <strong>الـ Smart Objects:</strong> تحويل العناصر إلى كائنات ذكية لحمايتها من فقدان الجودة (Blur/Pixelation) عند التكبير والتصغير المتكرر.</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4>4. الألوان والإضاءة (Adjustment Layers)</h4>
+                        <p>• التحكم المطلق في الإضاءة عبر: <strong>Curves, Levels, Brightness/Contrast</strong>.
+                        <br>• ضبط وتغيير الألوان عبر: <strong>Hue/Saturation, Color Balance, Selective Color</strong>.
+                        <br>• استخدام فلتر <strong>Camera Raw Filter</strong> لإضفاء التعديل اللوني النهائي واللمسة السينمائية والواقعية الاحترافية للتصميم.</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4>5. الدمج الرقمي (Photo Manipulation)</h4>
+                        <p>• دمج عناصر وصور متعددة ومن مصادر مختلفة لإنشاء مشهد واحد خيالي أو واقعي متناسق.
+                        <br>• ضبط <strong>الظلال (Shadows) والنور (Highlights)</strong> لتبدو الأجسام المدموجة متأثرة ببيئة المشهد الحقيقية.
+                        <br>• محاذاة <strong>المنظور (Perspective)</strong> ومراعاة الأحجام النسبية للأشياء في الفراغ.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STAGE 3: APPLICATION -->
+    <section id="stage3" class="stage-detail-section orange-theme">
+        <div class="detail-container">
+            <div class="detail-info">
+                <span class="stage-tag">المرحلة الثالثة</span>
+                <h2 class="detail-title">المرحلة التطبيقية: مجالات العمل بـ Photoshop</h2>
+                <p class="detail-lead">
+                    لا قيمة للنظريات دون مشاريع حقيقية. هنا نقوم بصياغة وإنشاء التصاميم المطلوبة يومياً من قبل العملاء والشركات.
+                </p>
+                
+                <div class="lessons-grid">
+                    <div class="lesson-item">
+                        <h4>1. تصاميم السوشيال ميديا (Social Media Designs)</h4>
+                        <p>• فهم مقاسات المنصات المختلفة بدقة: منشورات الفيسبوك والإنستقرام المربعة والطولية، ريلز الإنستقرام والـ Stories، وصور اليوتيوب المصغرة <strong>(YouTube Thumbnails)</strong>.
+                        <br>• صناعة هويات بصرية مخصصة لحسابات السوشيال ميديا تعبر عن العلامة التجارية وتكون مستمرة ومتناسقة.
+                        <br>• تصميم إعلانات الدمج والـ Manipulation الإعلانية الجاذبة للانتباه والتي ترفع من نسبة بقاء المشاهد وتزيد التفاعل <strong>(Retention-focused designs)</strong>.</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4>2. تصاميم المطبوعات التجارية (Print Design)</h4>
+                        <p>• تجهيز الملفات الفني للمطابع: تحديد <strong>هوامش الأمان (Safety lines)</strong> لمنع قص النصوص، وتحديد <strong>هامش التجاوز والقص (Bleed margin)</strong> لمنع ظهور حواف بيضاء.
+                        <br>• تصميم المنتجات الملموسة: <strong>البوسترات، الفلايرات، كروت العمل (Business Cards)</strong>، واللوحات الإعلانية الكبيرة في الشوارع <strong>(Billboards)</strong>.
+                        <br>• استخدام وتعديل الـ <strong>Mockups</strong> لعرض أعمالك ومطبوعاتك للعميل بشكل ثلاثي الأبعاد واقعي وجذاب لزيادة فرص قبول العمل.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stage 3 Visual Showcase -->
+            <div class="detail-simulator">
+                <div class="showcase-card">
+                    <h3 class="showcase-title">معرض تطبيقات المصمم المحترف 🎨</h3>
+                    <p class="sim-desc">اضغط على زر التبديل لمشاهدة كيف يتم استعراض التصميم بصيغة السوشيال ميديا، أو إرساله للمطبعة، أو عرضه للعميل كمجسم ثلاثي الأبعاد:</p>
+                    
+                    <div class="showcase-toggle">
+                        <button class="showcase-btn active" onclick="switchShowcase('social')">تصميم السوشيال ميديا</button>
+                        <button class="showcase-btn" onclick="switchShowcase('print')">تجهيز المطبوعات (CMYK)</button>
+                        <button class="showcase-btn" onclick="switchShowcase('mockup')">عرض الـ Mockup للعميل</button>
+                    </div>
+
+                    <div class="showcase-display">
+                        <!-- Social Preview -->
+                        <div id="showcase-social" class="showcase-content active">
+                            <div class="social-post">
+                                <div class="social-post-header">
+                                    <div class="user-avatar"></div>
+                                    <div class="user-details">
+                                        <h5>PixelBurst_Agency</h5>
+                                        <span>Sponsored</span>
+                                    </div>
+                                </div>
+                                <div class="social-post-image">
+                                    <div class="post-glow"></div>
+                                    <span class="discount-badge">خصم 50%</span>
+                                    <h4>احصل على تصميمك الإعلاني الخلاق اليوم!</h4>
+                                    <div class="post-footer">ابدأ معنا الآن</div>
+                                </div>
+                                <div class="social-post-likes">❤️ 1,284 Likes</div>
+                            </div>
+                        </div>
+
+                        <!-- Print Preview -->
+                        <div id="showcase-print" class="showcase-content">
+                            <div class="print-preview-container">
+                                <div class="bleed-box">
+                                    <span class="bleed-label">هامش الأمان والقص (Bleed Line)</span>
+                                    <div class="business-card-design">
+                                        <div class="card-logo">P.B</div>
+                                        <div class="card-holder-name">سمير أحمد</div>
+                                        <div class="card-holder-job">رئيس قسم الإبداع البصري</div>
+                                        <div class="card-meta">CMYK Mode | 300 DPI</div>
+                                    </div>
+                                </div>
+                                <p class="print-warning">⚠️ الخط الخارجي المتقطع هو خط القص، أي عنصر خارجه سيتم حذفه أثناء الطباعة.</p>
+                            </div>
+                        </div>
+
+                        <!-- Mockup Preview -->
+                        <div id="showcase-mockup" class="showcase-content">
+                            <div class="mockup-preview-container">
+                                <div class="perspective-box-wrap">
+                                    <div class="isometric-box box-side-1">
+                                        <div class="mockup-content">
+                                            <h4>شوكولاتة دارك</h4>
+                                            <p>تصميم فاخر</p>
+                                        </div>
+                                    </div>
+                                    <div class="isometric-box box-side-2"></div>
+                                    <div class="isometric-box box-side-3"></div>
+                                </div>
+                                <span class="mockup-shadow"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STAGE 4: MARKET ENTRY -->
+    <section id="stage4" class="stage-detail-section green-theme">
+        <div class="detail-container">
+            <!-- Stage 4 Simulator: Pricing Calculator -->
+            <div class="detail-simulator">
+                <div class="sim-card">
+                    <div class="sim-header">
+                        <span class="sim-dot red"></span>
+                        <span class="sim-dot yellow"></span>
+                        <span class="sim-dot green"></span>
+                        <span class="sim-title">آلة تسعير المشاريع الذكية (المصمم المحترف)</span>
+                    </div>
+                    <div class="sim-body">
+                        <p class="sim-desc">احسب سعر مشروعك بناءً على الجهد والوقت وقيمة التصميم لتتجنب الأسعار العشوائية وتضمن دخلاً عادلاً:</p>
+                        
+                        <div class="pricing-calculator">
+                            <div class="calc-inputs">
+                                <div class="control-group">
+                                    <label>نوع المشروع المطلوب:</label>
+                                    <select id="project-type" class="calc-select" onchange="calculatePrice()">
+                                        <option value="15">تصميم سوشيال ميديا فردي (بسيط)</option>
+                                        <option value="50">حملة إعلانية دمج رقمي (Manipulation)</option>
+                                        <option value="120">هوية بصرية متكاملة (Logo & Style Guide)</option>
+                                        <option value="80">تصميم مطبوعات وكتيبات تجارية</option>
+                                    </select>
+                                </div>
+
+                                <div class="control-group">
+                                    <label>عدد ساعات العمل المتوقعة: <span id="hours-val">5</span> ساعات</label>
+                                    <input type="range" min="1" max="60" value="5" class="slider" id="hours-slider" oninput="calculatePrice()">
+                                </div>
+
+                                <div class="control-group">
+                                    <label>سعر الساعة الخاص بك (حسب خبرتك): <span id="rate-val">$15</span> /ساعة</label>
+                                    <input type="range" min="5" max="100" step="5" value="15" class="slider" id="rate-slider" oninput="calculatePrice()">
+                                </div>
+
+                                <div class="control-group">
+                                    <label>عدد التعديلات المسموح بها مجاناً:</label>
+                                    <select id="revisions-count" class="calc-select" onchange="calculatePrice()">
+                                        <option value="0">تعديلين مجانيين (الموصى به)</option>
+                                        <option value="10">تعديلات مفتوحة (غير مستحب ويضيف تكلفة مخاطرة)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="calc-result">
+                                <div class="result-title">السعر الإجمالي المقترح للمشروع</div>
+                                <div class="result-price" id="total-price">$90</div>
+                                <p class="result-breakdown" id="price-breakdown">سعر العمل الأساسي ($75) + تكلفة قيمة التصميم ونوع المشروع ($15)</p>
+                                <div class="client-tip">
+                                    <strong>💡 نصيحة للتعامل مع العميل:</strong>
+                                    <span id="tip-text">حدد تعديلين مجاناً في العقد، واشترط أن أي تعديل إضافي بعدهما سيكون بقيمة 15% من السعر الإجمالي للمشروع.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="detail-info">
+                <span class="stage-tag">المرحلة الرابعة</span>
+                <h2 class="detail-title">الانطلاق لسوق العمل والتطوير المالي</h2>
+                <p class="detail-lead">
+                    تحويل المهارة الفنية إلى دخل مادي يتطلب عقلية ريادية وفهم جيد لكيفية إدارة العملاء وتقديم أعمالك.
+                </p>
+                
+                <div class="lessons-grid">
+                    <div class="lesson-item">
+                        <h4>1. بناء معرض الأعمال (Portfolio)</h4>
+                        <p>• اختيار أفضل <strong>5 إلى 8 مشاريع قوية ومتنوعة</strong> فقط لنشرها على منصة Behance لتعبر عن قوتك.
+                        <br>• عدم الاكتفاء بالصور النهائية، بل عرض "طريقة التفكير" من خلال دراسة حالة مفصلة <strong>(Case Study)</strong> تشرح المشكلة والخطوات والحل البرمجي/البصري المتبع.</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4>2. التعامل مع العملاء (Client Management)</h4>
+                        <p>• <strong>قراءة وتحليل الـ Brief:</strong> فهم طلب العميل بدقة وتفكيكه لاستخراج الفكرة التصميمية المناسبة.
+                        <br>• <strong>قواعد وتعديلات العميل:</strong> وضع حدود واضحة ومسبقة لعدد التعديلات المتفق عليها في الاتفاق المكتوب لتجنب السلسلة اللانهائية من التعديلات المرهقة.</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4>3. التسعير الاحترافي وقيمة العمل</h4>
+                        <p>• <strong>أسس التسعير العادل:</strong> تسعير عملك بناءً على <strong>الوقت المستغرق، الجهد المبذول، وقيمة التصميم وأهميته للمشروع البصري للعميل في السوق</strong>.
+                        <br>• تجنب الأسعار العشوائية لضمان استمرارك وتغطية اشتراكات أدواتك وتكاليفك كـ Freelancer Professional.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual feedings & references -->
+    <section class="visual-feedings">
+        <div class="section-header">
+            <h2>مواقع التغذية البصرية الموصى بها (Visual Feeding)</h2>
+            <p>لا تتوقف عن إطعام عينيك يومياً بأفضل التصاميم العالمية لتظل في القمة وتفهم "ليه التصميم ده مقنع؟"</p>
+        </div>
+        <div class="feed-links">
+            <a href="https://www.behance.net" target="_blank" class="feed-card card-behance">
+                <h3>Behance</h3>
+                <p>الملجأ الأول لمشاهدة دراسات الحالة الكاملة وتصاميم الهويات البصرية المتكاملة.</p>
+            </a>
+            <a href="https://dribbble.com" target="_blank" class="feed-card card-dribbble">
+                <h3>Dribbble</h3>
+                <p>مثالي للإلهام السريع، الألوان العصرية، والتفاصيل الدقيقة والواجهات الرسومية.</p>
+            </a>
+            <a href="https://pinterest.com" target="_blank" class="feed-card card-pinterest">
+                <h3>Pinterest</h3>
+                <p>رائع جداً لتجميع اللوحات المزاجية (Mood boards) والأفكار الإعلانية المتنوعة.</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- Main Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p>المنهج الاحترافي لإعداد مصمم جرافيك - صمم بواسطة Antigravity بأعلى معايير الإبداع والتفاعل 🚀</p>
+            <p class="copyright">&copy; 2026 جميع الحقوق محفوظة لطلاب الجرافيك الطامحين للاحتراف</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="color-wheel.js"></script>
+    <script src="photoshop-sim.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
